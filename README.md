@@ -84,7 +84,7 @@ CPU/GPU 학습 시험을 통과했다. 시험 GPU는 RTX 3050 Laptop이며, 최�
 - [사용자 볼륨 보호와 기존 서버 업데이트](OPFW/ml_prediction_manager_v2/tests/VOLUME_SANDBOX.md)
 
 ### fDT(Federated Digital Twin) 정의 – 기여자 관점
-> 작성: 이준 (KOREATECH 컴퓨터공학부)
+> 작성: 이준 (한국기술교육대학교 SMART CPS LAB)
 
 fDT(연합 디지털 트윈)는 서로 독립적으로 구축·운영되는 여러 디지털 트윈을 하나의 중앙 시스템으로 합치지 않고, 공통 인터페이스로 연결해 상태·이벤트·모델을 주고받으며 하나의 더 큰 트윈처럼 함께 동작하게 하는 구조이다. 각 트윈은 자기 데이터와 시뮬레이션의 소유권을 유지하고, 합의된 정보만 공유한다.
 
